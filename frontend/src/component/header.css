@@ -1,0 +1,351 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Playfair+Display:wght@700;800&display=swap');
+
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 2000;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 5%;
+  background: #ffffff;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  font-family: 'Poppins', 'Segoe UI', sans-serif;
+  height: 100px;
+  box-sizing: border-box;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #ff6b35 0%, #ff8c42 100%);
+  padding: 8px;
+  border-radius: 50%;
+  box-shadow: 0 4px 12px rgba(255, 107, 53, 0.3);
+}
+
+.logo {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #ffffff;
+}
+
+.brand-details {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.restaurant-name {
+  margin: 0;
+  font-size: 2rem;
+  font-family: 'Playfair Display', serif;
+  background: linear-gradient(135deg, #ff6b35 0%, #ff8c42 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  text-shadow: none;
+}
+
+
+.location-box {
+  display: flex;
+  align-items: center;
+  font-size: 0.9rem;
+  color: #666;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+}
+
+.location-icon {
+  margin-right: 8px;
+  font-size: 1.1rem;
+}
+
+.header-right {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.header-right nav {
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links li {
+  cursor: pointer;
+  font-weight: 600;
+  color: #333;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  padding-bottom: 5px;
+  border-bottom: 2px solid transparent;
+}
+
+.cart-header-badge {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #fff5f0;
+  border: 2px solid #ff6b35;
+  padding: 8px 16px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-right: 10px;
+}
+
+.cart-header-badge:hover {
+  background: #ff6b35;
+  box-shadow: 0 4px 12px rgba(255, 107, 53, 0.2);
+}
+
+.cart-header-badge:hover .cart-icon,
+.cart-header-badge:hover .cart-qty,
+.cart-header-badge:hover .cart-total {
+  color: white;
+}
+
+.cart-icon {
+  font-size: 1.4rem;
+}
+
+.cart-info-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.cart-qty {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #666;
+  text-transform: uppercase;
+}
+
+.cart-total {
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: #ff6b35;
+}
+
+.cart-header-badge:hover .cart-total {
+  color: white;
+}
+
+.nav-links li:hover {
+  color: #ff6b35;
+  border-bottom-color: #ff6b35;
+}
+
+/* Restaurant Status Styles */
+.restaurant-status {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  text-align: center;
+}
+
+.status-badge {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: linear-gradient(135deg, #ff6b35 0%, #ff8c42 100%);
+  color: white;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-weight: 700;
+  font-size: 0.95rem;
+  box-shadow: 0 4px 12px rgba(255, 107, 53, 0.3);
+}
+
+.status-indicator {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  background-color: #fff;
+  border-radius: 50%;
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+    box-shadow: 0 0 0 0 rgba(255, 255, 255, 0.7);
+  }
+  50% {
+    opacity: 0.8;
+  }
+}
+
+.status-text {
+  font-weight: 700;
+}
+
+.timing {
+  font-size: 0.85rem;
+  color: #666;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+}
+
+/* Action Buttons */
+.header-right {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.btn {
+  padding: 10px 24px;
+  border: none;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: 'Poppins', sans-serif;
+  text-transform: capitalize;
+}
+
+.btn-service {
+  background-color: transparent;
+  color: #ff6b35;
+  border: 2px solid #ff6b35;
+}
+
+.btn-service:hover {
+  background-color: #ff6b35;
+  color: white;
+  box-shadow: 0 6px 20px rgba(255, 107, 53, 0.4);
+  transform: translateY(-2px);
+}
+
+.btn-book {
+  background: linear-gradient(135deg, #ff6b35 0%, #ff8c42 100%);
+  color: white;
+  border: none;
+  box-shadow: 0 4px 15px rgba(255, 107, 53, 0.3);
+}
+
+.btn-book:hover {
+  background: linear-gradient(135deg, #ff5920 0%, #ff7a2a 100%);
+  box-shadow: 0 8px 25px rgba(255, 107, 53, 0.5);
+  transform: translateY(-2px);
+}
+
+/* Contact Info */
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-left: 20px;
+  padding-left: 20px;
+  border-left: 2px solid #ff6b35;
+}
+
+.country-select {
+  padding: 6px 12px;
+  border: 1px solid #ff6b35;
+  border-radius: 6px;
+  background-color: white;
+  color: #333;
+  font-weight: 600;
+  font-size: 0.85rem;
+  cursor: pointer;
+  font-family: 'Poppins', sans-serif;
+  transition: all 0.3s ease;
+}
+
+.country-select:hover {
+  background-color: #fff5f0;
+  border-color: #ff5920;
+}
+
+.country-select:focus {
+  outline: none;
+  border-color: #ff5920;
+  box-shadow: 0 0 8px rgba(255, 107, 53, 0.3);
+}
+
+.phone-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.phone-icon {
+  font-size: 1.1rem;
+  color: #ff6b35;
+}
+
+.phone-number {
+  font-weight: 600;
+  color: #333;
+  font-size: 0.9rem;
+  letter-spacing: 0.5px;
+}
+
+/* Select Dropdown styling */
+.service-selector {
+  padding: 10px 40px 10px 20px;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 700;
+  font-size: 0.95rem;
+  cursor: pointer;
+  background: white;
+  color: #333;
+  border: 2px solid #ff6b35;
+  border-radius: 8px;
+  background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ff6b35' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e");
+  background-repeat: no-repeat;
+  background-position: right 15px center;
+  background-size: 15px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  min-width: 170px;
+  text-align: left;
+}
+
+/* Hover Effect */
+.service-selector:hover {
+  border-color: #ff8c42;
+  box-shadow: 0 6px 15px rgba(255, 107, 53, 0.2);
+  transform: translateY(-1px);
+}
+
+.service-selector:focus {
+  outline: none;
+  border-color: #ff5920;
+  background-color: #fffaf8;
+}
+
+/* Dropdown ke andar ke options */
+.custom-select option {
+  font-weight: 600;
+  padding: 10px;
+  background: white;
+  color: #333;
+}

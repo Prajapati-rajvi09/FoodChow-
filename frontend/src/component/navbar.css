@@ -1,0 +1,72 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&display=swap');
+
+.sub-menu-bar {
+  position: fixed;
+  top: 100px;
+  left: 0;
+  width: 100%;
+  height: 50px;
+  z-index: 1900;
+  background: #ffffff;
+  padding: 0 5%;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  border-top: 1px solid rgba(255, 107, 53, 0.15);
+  border-bottom: 2px solid #ff6b35;
+  box-shadow: 0 4px 12px rgba(255, 107, 53, 0.08);
+  font-family: 'Poppins', 'Segoe UI', sans-serif;
+  box-sizing: border-box;
+}
+
+.menu-list {
+  list-style: none;
+  display: flex;
+  margin: 0;
+  padding: 0;
+  gap: 10px;
+}
+
+.menu-list li a {
+  display: inline-block;
+  color: #333;
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 600;
+  font-family: 'Poppins', sans-serif;
+  letter-spacing: 0.3px;
+  padding: 14px 20px;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+/* Underline animation — header ke nav-links jaisi */
+.menu-list li a::after {
+  content: '';
+  position: absolute;
+  bottom: 8px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0;
+  height: 2.5px;
+  background: linear-gradient(135deg, #ff6b35 0%, #ff8c42 100%);
+  border-radius: 2px;
+  transition: width 0.3s ease;
+}
+
+.menu-list li a:hover {
+  color: #ff6b35;
+}
+
+.menu-list li a:hover::after {
+  width: 70%;
+}
+
+/* Active link styling */
+.menu-list li a.active {
+  color: #ff6b35;
+}
+
+.menu-list li a.active::after {
+  width: 70%;
+}

@@ -1,0 +1,6 @@
+.app {
+  padding-top: 150px; /* Header (100px) + Navbar (50px) */
+  padding-bottom: 50px; /* Footer (45px) + small buffer */
+  min-height: 100vh;
+  box-sizing: border-box;
+}

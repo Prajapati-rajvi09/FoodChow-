@@ -1,0 +1,171 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+.lunch-container {
+  padding: 40px 5% 80px;
+  background: #fdfdfd;
+  min-height: 100vh;
+  font-family: 'Poppins', sans-serif;
+}
+
+.lunch-banner {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.lunch-banner h1 {
+  color: #ff6b35;
+  font-size: 2.6rem;
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+.lunch-banner p {
+  color: #666;
+  font-size: 1.1rem;
+}
+
+/* ── Search Bar ── */
+.search-bar {
+  display: flex;
+  align-items: center;
+  background: white;
+  border: 1.5px solid #e0e0e0;
+  border-radius: 14px;
+  padding: 8px 10px 8px 20px;
+  max-width: 480px;
+  margin: 0 auto 32px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.03);
+  transition: all 0.3s ease;
+}
+
+.search-bar:focus-within {
+  border-color: #ff6b35;
+  box-shadow: 0 4px 20px rgba(255, 107, 53, 0.15);
+}
+
+.search-icon-wrapper {
+  background: #ff6b35;
+  color: white;
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.search-icon-wrapper:hover {
+  transform: scale(1.05);
+}
+
+.search-bar input {
+  border: none;
+  outline: none;
+  width: 100%;
+  font-size: 1rem;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* ── Menu Grid ── */
+.lunch-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+.lunch-card {
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+  transition: transform 0.3s ease;
+  border: 1px solid #eee;
+  display: flex;
+  flex-direction: column;
+}
+
+.lunch-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(255, 107, 53, 0.1);
+}
+
+.card-img-placeholder {
+  height: 180px;
+  background: linear-gradient(135deg, #fff3f0, #ffeae4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 3rem;
+}
+
+.card-content {
+  padding: 20px;
+  flex-grow: 1;
+}
+
+.card-content h3 {
+  font-size: 1.25rem;
+  color: #333;
+  margin-bottom: 8px;
+}
+
+.card-content p {
+  font-size: 0.9rem;
+  color: #777;
+  line-height: 1.5;
+}
+
+.lunch-footer {
+  padding: 20px;
+  border-top: 1px solid #f5f5f5;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.lunch-price {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #ff6b35;
+}
+
+.add-btn {
+  background: #ff6b35;
+  color: white;
+  border: none;
+  padding: 8px 20px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.add-btn:hover {
+  background: #e55a2b;
+}
+
+.qty-control {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  background: #fff5f2;
+  padding: 5px 12px;
+  border-radius: 8px;
+  border: 1px solid #ff6b35;
+}
+
+.qty-control button {
+  background: transparent;
+  border: none;
+  color: #ff6b35;
+  font-size: 1.2rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.qty-control span {
+  font-weight: 700;
+  color: #333;
+}

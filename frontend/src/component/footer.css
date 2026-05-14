@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+.footer-wrapper {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  z-index: 2000;
+  background: #2d3436;
+  color: #dfe6e9;
+  padding: 10px 5%;
+  font-family: 'Poppins', sans-serif;
+  height: 45px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+.footer-bottom {
+  text-align: center;
+  font-size: 0.9rem;
+  color: #b2bec3;
+}
+
+.footer-bottom span {
+  color: #ff6b35;
+  font-weight: 600;
+}
+
+.footer-bottom p {
+  margin: 0;
+}
